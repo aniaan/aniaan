@@ -10,7 +10,7 @@
 | [avante-corp/avante.nvim](https://github.com/avante-corp/avante.nvim) | Lua | 18k | [9](https://github.com/avante-corp/avante.nvim/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 | [pandas-dev/pandas](https://github.com/pandas-dev/pandas) | Python | 50k | [6](https://github.com/pandas-dev/pandas/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 | [apache/superset](https://github.com/apache/superset) | Python | 75k | [3](https://github.com/apache/superset/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | TypeScript | 395k | [1](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | TypeScript | 396k | [1](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 | [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui) | Python | 165k | [1](https://github.com/AUTOMATIC1111/stable-diffusion-webui/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 | [langgenius/dify](https://github.com/langgenius/dify) | Python | 162k | [1](https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | Python | 98k | [1](https://github.com/vllm-project/vllm/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
@@ -22,11 +22,11 @@
 | [arco-design/arco-design](https://github.com/arco-design/arco-design) | TypeScript | 5.8k | [1](https://github.com/arco-design/arco-design/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 | [messense/jieba-rs](https://github.com/messense/jieba-rs) | Rust | 1k | [1](https://github.com/messense/jieba-rs/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 | [asdf-community/asdf-golang](https://github.com/asdf-community/asdf-golang) | Shell | 647 | [1](https://github.com/asdf-community/asdf-golang/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
-| [preset-io/elasticsearch-dbapi](https://github.com/preset-io/elasticsearch-dbapi) | Python | 119 | [1](https://github.com/preset-io/elasticsearch-dbapi/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
+| [preset-io/elasticsearch-dbapi](https://github.com/preset-io/elasticsearch-dbapi) | Python | 120 | [1](https://github.com/preset-io/elasticsearch-dbapi/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 | [rfrancis/asdf-gradle](https://github.com/rfrancis/asdf-gradle) | Shell | 38 | [1](https://github.com/rfrancis/asdf-gradle/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 | [jdx/xx](https://github.com/jdx/xx) | Rust | 37 | [1](https://github.com/jdx/xx/pulls?q=is%3Apr+is%3Amerged+author%3Aaniaan) |
 
 
-<sub>Last updated: 2026-12-10 13:04:23 UTC</sub>
+<sub>Last updated: 2026-12-11 13:46:03 UTC</sub>
 
 <!-- CONTRIBUTION_STATS:END -->
